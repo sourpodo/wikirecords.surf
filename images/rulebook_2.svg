@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="161.72173"
+   height="80.107956"
+   font-family="'Times New Roman', 'Liberation Serif'"
+   viewBox="0 0 1617.2172 801.07955"
+   version="1.1"
+   id="svg24"
+   sodipodi:docname="Hyperlink example.svg"
+   inkscape:version="1.0.1 (3bc2e813f5, 2020-09-07)">
+  <metadata
+     id="metadata30">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs28" />
+  <sodipodi:namedview
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1"
+     objecttolerance="10"
+     gridtolerance="10"
+     guidetolerance="10"
+     inkscape:pageopacity="0"
+     inkscape:pageshadow="2"
+     inkscape:window-width="1902"
+     inkscape:window-height="973"
+     id="namedview26"
+     showgrid="false"
+     fit-margin-top="10"
+     lock-margins="true"
+     fit-margin-left="10"
+     fit-margin-right="10"
+     fit-margin-bottom="10"
+     inkscape:zoom="43.822222"
+     inkscape:cx="77.96611"
+     inkscape:cy="65.030642"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="g22"
+     inkscape:document-rotation="0" />
+  <style
+     type="text/css"
+     id="style10">stroke: #ad6d05;fill: #ad6d05;stroke: #0645ad;fill: #0645ad;#link-text:hover { fill: #a80300; }
+#link-underline:hover { stroke: #a80300; }
+.dark { #link-text }
+</style>
+  <text
+     xml:space="preserve"
+     style="font-style:normal;font-weight:normal;font-size:173.333px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:10"
+     x="98.055809"
+     y="238.23849"
+     id="text34"><tspan
+       sodipodi:role="line"
+       id="tspan32"
+       x="98.055809"
+       y="238.23849"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:173.333px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';stroke-width:10">The quick brown</tspan><tspan
+       sodipodi:role="line"
+       x="98.055809"
+       y="454.90472"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:173.333px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';stroke-width:10"
+       id="tspan36">fox <tspan
+   style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:173.333px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;text-decoration: underline;text-decoration-line: underline;fill:#0000ff"
+   id="tspan46">jumps</tspan> over</tspan><tspan
+       sodipodi:role="line"
+       x="98.055809"
+       y="671.57098"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:173.333px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';stroke-width:10"
+       id="tspan44">the lazy dog.</tspan><tspan
+       sodipodi:role="line"
+       x="98.055809"
+       y="888.23724"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:173.333px;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';stroke-width:10"
+       id="tspan38" /></text>
+  <g
+     fill="#ffffff"
+     fill-rule="evenodd"
+     stroke-width="7.7"
+     id="g22"
+     transform="translate(130.14875,278.86472)">
+    <path
+       d="m 581.37,343.59 c 0,-2.61 -0.12,-12.94 -0.12,-12.94 0,0 -35.9,-30.03 -37.86,-48.96 -1.96,-18.94 -1.31,-57.45 -1.31,-57.45 0,0 0.15,-2.3 -2.17,-10.42 -11.51,-11.32 19,-31.87 30.9,-3.29 2.61,20.89 2.68,22.81 2.61,31.99 -0.03,3.26 -0.14,-88.59 0,-100.54 7.26,-6.11 15.3,-14.08 31.33,0.65 0.38,8.88 0,94.01 0,94.01 l 0.65,-53.53 c 0,0 28.73,-7.18 29.38,5.22 0.65,12.4 -0.65,41.13 -0.65,41.13 l 1.31,-39.17 c 0,0 22.35,-4.76 31.49,10.25 -0.04,19.63 -0.77,35.94 -0.77,35.94 0,0 -0.08,-1.69 0.92,-32.91 0.65,0 11.44,-4.15 21.24,4.99 2.61,14.36 0.65,73.77 0.65,73.77 0,0 -0.16,16.32 -15.01,32.64 -4.16,18.69 -4.25,29.3 -4.25,29.3 z"
+       stroke="#000000"
+       stroke-linejoin="round"
+       id="path16" />
+    <path
+       d="m 581.26,360.68 c 0,0 0.18,-11.57 0.16,-16.57 3.59,0.08 80.3,0.12 88.26,0.16 -0.08,6.2 0.28,19.1 0.28,19.1 z"
+       stroke="#000000"
+       id="path18" />
+    <path
+       d="m 589.14,352.29 -0.29,8.83 5.42,0.52 13.56988,1.23777 24.26148,1.10541 24.64864,-0.20318 5.48,-0.29 -0.23,-11.37 -63.98041,1.09278 z"
+       stroke="#ffffff"
+       id="path20"
+       sodipodi:nodetypes="cccccccccc" />
+  </g>
+</svg>
